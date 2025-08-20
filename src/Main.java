@@ -22,8 +22,8 @@ public class Main {
         var wordToGuess = words[randon.nextInt(words.length)];
 
         /**
-         * game c'est le paramettre du jeu
-         * il prend en paramettre en mot à trouver (wordToGuess) et le nombre de vies du jeu(10)
+         * Game c'est le paramettre du jeu
+         * Ll prend en paramettre en mot à trouver (wordToGuess) et le nombre de vies du jeu(10)
          */
         var game = new GuessGame(wordToGuess, 10);
     }
