@@ -1,3 +1,5 @@
+import com.dyma.game.GuessGame;
+
 import java.util.Random;
 import java.util.Scanner;
 
@@ -23,6 +25,6 @@ public class Main {
          * game c'est le paramettre du jeu
          * il prend en paramettre en mot à trouver (wordToGuess) et le nombre de vies du jeu(10)
          */
-        var game = GuessGame(wordToGuess, 10);
+        var game = new GuessGame(wordToGuess, 10);
     }
 }
