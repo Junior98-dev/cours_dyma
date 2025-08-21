@@ -32,4 +32,8 @@ public class GuessGame {
     public void guessLetters(char letter) {
 
     }
+
+    public boolean isLost() {
+        return false;
+    }
 }
