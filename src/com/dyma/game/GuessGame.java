@@ -34,7 +34,7 @@ public class GuessGame {
     }
 
     public boolean isLost() {
-        return false;
+        return lifePoints <= 0;
     }
 
     public boolean isWon() {
