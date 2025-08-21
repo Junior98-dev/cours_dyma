@@ -34,6 +34,8 @@ public class Main {
             System.out.println("Entrez une lettre : ");
             final var letter = scanner.nextLine().charAt(0); // Récupérer le premier caractère de la chaine entrée
 
+            game.guessLetters(letter);
+
         }
     }
 }

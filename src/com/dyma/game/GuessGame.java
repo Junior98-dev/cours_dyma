@@ -28,4 +28,8 @@ public class GuessGame {
                 " | mot à deviner : " + guessWord +
                 '}';
     }
+
+    public void guessLetters(char letter) {
+
+    }
 }
