@@ -28,5 +28,8 @@ public class Main {
         final var game = new GuessGame(wordToGuess, 10);
 
         System.out.println("Début du jeu pendu!");
+        while (true) {
+            System.out.println(game);
+        }
     }
 }
