@@ -35,8 +35,10 @@ public class Main {
             final var letter = scanner.nextLine().charAt(0); // Récupérer le premier caractère de la chaine entrée
 
             game.guessLetters(letter);
-            if(game.isLost()){}
+            if(game.isLost()){
 
+            }
+            if(game.isWon()){}
         }
     }
 }

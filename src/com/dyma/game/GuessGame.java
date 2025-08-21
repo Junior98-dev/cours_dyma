@@ -36,4 +36,8 @@ public class GuessGame {
     public boolean isLost() {
         return false;
     }
+
+    public boolean isWon() {
+        return false;
+    }
 }
