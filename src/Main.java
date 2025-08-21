@@ -30,6 +30,10 @@ public class Main {
         System.out.println("Début du jeu pendu!");
         while (true) {
             System.out.println(game);
+            // demander au joueur de saisir une lettre
+            System.out.println("Entrez une lettre : ");
+            final var letter = scanner.nextLine().charAt(0); // Récupérer le premier caractère de la chaine entrée
+
         }
     }
 }
