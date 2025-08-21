@@ -20,4 +20,12 @@ public class GuessGame {
             this.guessWord.add('_');
         }
     }
+
+    @Override
+    public String toString() {
+        return "GuessGame{" +
+                "lifePoints=" + lifePoints +
+                ", guessWord=" + guessWord +
+                '}';
+    }
 }
