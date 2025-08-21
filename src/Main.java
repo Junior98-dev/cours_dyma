@@ -36,7 +36,10 @@ public class Main {
 
             game.guessLetters(letter);
             if(game.isLost()){
-
+                //Affichage de l'état du jeu
+                System.out.println(game);
+                System.out.println("Perdu !");
+                break;
             }
             if(game.isWon()){}
         }
