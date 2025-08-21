@@ -41,7 +41,11 @@ public class Main {
                 System.out.println("Perdu !");
                 break;
             }
-            if(game.isWon()){}
+            if(game.isWon()){
+                System.out.println(game);
+                System.out.println("Gagné !");
+                break;
+            }
         }
     }
 }
