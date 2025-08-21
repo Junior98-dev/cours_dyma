@@ -24,8 +24,8 @@ public class GuessGame {
     @Override
     public String toString() {
         return "GuessGame{" +
-                "lifePoints=" + lifePoints +
-                ", guessWord=" + guessWord +
+                "points de vie : " + lifePoints +
+                " | mot à deviner : " + guessWord +
                 '}';
     }
 }
