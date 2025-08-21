@@ -26,5 +26,7 @@ public class Main {
          * Ll prend en paramettre en mot à trouver (wordToGuess) et le nombre de vies du jeu(10)
          */
         final var game = new GuessGame(wordToGuess, 10);
+
+        System.out.println("Début du jeu pendu!");
     }
 }
