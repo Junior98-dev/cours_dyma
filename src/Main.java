@@ -7,7 +7,7 @@ public class Main {
 
     public static void main(String[] args) {
         // Pour permettre au joueur de saisir un mot dans la console
-        final var Scanner =  new Scanner(System.in);
+        final var scanner =  new Scanner(System.in);
         // Pour retourner les mots aléatoires
         final var randon = new Random();
         // Un tableau de String séparé par des spaces.
