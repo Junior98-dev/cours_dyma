@@ -11,5 +11,13 @@ public class GuessGame {
 
 
     public GuessGame(String wordToGuess, int lifePoints) {
+        // Alimentation du secretWord en itérant sur chaque caractère du wordToGuess
+        for(char c : wordToGuess.toCharArray()){
+            secretWord.add(c);
+        }
+        this.lifePoints = lifePoints;
+        for(int index = 0; index < secretWord.size(); index++){
+            this.guessWord.add('_');
+        }
     }
 }
