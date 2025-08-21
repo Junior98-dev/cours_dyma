@@ -38,6 +38,6 @@ public class GuessGame {
     }
 
     public boolean isWon() {
-        return false;
+        return !guessWord.contains('_'); // Si guessWord ne contient plus '_' c'est que le joueur a trouvé tous les caractères du mot.
     }
 }
