@@ -32,7 +32,7 @@ public class Main {
             System.out.println(game);
             // demander au joueur de saisir une lettre
             System.out.println("Entrez une lettre : ");
-            final var letter = scanner.nextLine().charAt(0); // Récupérer le premier caractère de la chaine entrée
+            final var letter = scanLetter(scanner); // Récupérer le premier caractère de la chaine entrée
 
             game.guessLetters(letter);
             if(game.isLost()){
@@ -49,5 +49,9 @@ public class Main {
 
 
         }
+    }
+
+    private static char scanLetter(Scanner scanner) {
+        return scanner.nextLine().charAt(0);
     }
 }
