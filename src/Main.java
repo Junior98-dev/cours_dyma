@@ -18,43 +18,51 @@ public class Main {
          * ça taille est comprise en 0 et la taille du tableau
          * wordToGuess est le mot qu'il faut trouver
          */
-        final var wordToGuess = words[randon.nextInt(words.length)];
+        var wordToGuess = words[randon.nextInt(words.length)];
 
         /**
          * Game c'est le paramettre du jeu
          * Ll prend en paramettre en mot à trouver (wordToGuess) et le nombre de vies du jeu(10)
          */
-        final var game = new GuessGame(wordToGuess, 10);
+        var game = new GuessGame(wordToGuess, 10);
 
         System.out.println("Début du jeu pendu!");
         while (true) {
             System.out.println(game);
-            final var letter = scanLetter(); // Récupérer le premier caractère de la chaine entrée
+            final var letter = scanLetter("Entrez une lettre : "); // Récupérer le premier caractère de la chaine entrée
 
             game.guessLetters(letter);
             if(game.isLost()){
                 //Affichage de l'état du jeu
                 System.out.println(game);
                 System.out.println("Perdu !");
-                break;
             }
             if(game.isWon()){
                 System.out.println(game);
                 System.out.println("Gagné !");
-                break;
+            }
+            if(game.isLost() || game.isWon()){
+                var replayAnswer = scanLetter("Voulez-vous rejouer ?");
+                if(replayAnswer == 'y' || replayAnswer == 'Y' || replayAnswer == 'o' || replayAnswer == 'O') {
+                    wordToGuess = words[randon.nextInt(words.length)];
+                    game = new GuessGame(wordToGuess, 10);
+
+                }else{
+                    break;
+                }
             }
 
 
         }
     }
 
-    private static char scanLetter() {
+    private static char scanLetter(String question) {
         // Pour permettre au joueur de saisir un mot dans la console
         final var scanner =  new Scanner(System.in);
         Character letter = null;
 
         do {
-            System.out.println("Entrez une lettre : ");
+            System.out.println(question);
             var input = scanner.nextLine();
             if(input.length() == 1) {
                 letter = input.charAt(0);
