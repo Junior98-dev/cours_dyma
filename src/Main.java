@@ -6,8 +6,7 @@ import java.util.Scanner;
 public class Main {
 
     public static void main(String[] args) {
-        // Pour permettre au joueur de saisir un mot dans la console
-        final var scanner =  new Scanner(System.in);
+
         // Pour retourner les mots aléatoires
         final var randon = new Random();
         // Un tableau de String séparé par des spaces.
@@ -30,9 +29,7 @@ public class Main {
         System.out.println("Début du jeu pendu!");
         while (true) {
             System.out.println(game);
-            // demander au joueur de saisir une lettre
-            System.out.println("Entrez une lettre : ");
-            final var letter = scanLetter(scanner); // Récupérer le premier caractère de la chaine entrée
+            final var letter = scanLetter(); // Récupérer le premier caractère de la chaine entrée
 
             game.guessLetters(letter);
             if(game.isLost()){
@@ -51,7 +48,18 @@ public class Main {
         }
     }
 
-    private static char scanLetter(Scanner scanner) {
-        return scanner.nextLine().charAt(0);
+    private static char scanLetter() {
+        // Pour permettre au joueur de saisir un mot dans la console
+        final var scanner =  new Scanner(System.in);
+        Character letter = null;
+
+        do {
+            System.out.println("Entrez une lettre : ");
+            var input = scanner.nextLine();
+            if(input.length() == 1) {
+                letter = input.charAt(0);
+            }
+        }while(letter == null);
+        return letter;
     }
 }
