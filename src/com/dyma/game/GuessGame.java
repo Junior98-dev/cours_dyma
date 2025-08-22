@@ -29,7 +29,26 @@ public class GuessGame {
                 '}';
     }
 
+
+    /**
+     *
+     * @param letter
+     * La methode guessLetters permet de verifier si le caractère saisi est présent dans le tableau secretWord et non dans guessWord
+     * Puis itère sur secretWord pour trouver la position du caractère pour le placer au bon endroit dans le guessWord
+     * Si le caractère n'est pas présent le joueur perd 1 point.
+     */
     public void guessLetters(char letter) {
+        if(secretWord.contains(letter) && !guessWord.contains(letter)){
+            int index = 0;
+            for(char c : secretWord){
+                if(c == letter){
+                    guessWord.set(index, c);
+                }
+                index++;
+            }
+        }else{
+            lifePoints -= 1;
+        }
 
     }
 
