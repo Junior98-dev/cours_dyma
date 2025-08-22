@@ -1,13 +1,16 @@
 package com.dyma.game;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 public class GuessGame {
 
     private final List<Character> secretWord =  new ArrayList<>(); // Pour recueillir la liste des caractères du mot secret
     private int lifePoints; // Nombre de vies du joueur
     private final List<Character> guessWord = new ArrayList<>(); // Progrès de l'utilisateur
+    private final Set<Character> guessedLetters = new HashSet<>();
 
 
     public GuessGame(String wordToGuess, int lifePoints) {
@@ -26,6 +29,7 @@ public class GuessGame {
         return "GuessGame{" +
                 "points de vie : " + lifePoints +
                 " | mot à deviner : " + guessWord +
+                " | caractères déja saisi : " + guessedLetters +
                 '}';
     }
 
@@ -38,6 +42,7 @@ public class GuessGame {
      * Si le caractère n'est pas présent le joueur perd 1 point.
      */
     public void guessLetters(char letter) {
+        guessedLetters.add(letter);
         if(secretWord.contains(letter) && !guessWord.contains(letter)){
             int index = 0;
             for(char c : secretWord){
